@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crypto Blue Rocks — React/Tailwind (11 slajdów)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: { bg:'#06151b', brand1:'#38bdf8', brand2:'#14b8a6' }
+          }
+        }
+      }
+    </script>
+    <style>
+      html,body,#root{height:100%}
+      body{background:#06151b;color:#e6faff}
+      .snap{scroll-snap-type:y mandatory}
+      .slide{scroll-snap-align:start; min-height:100vh}
+      .progress{position:fixed; top:0; left:0; height:3px; width:0; background:linear-gradient(90deg,#38bdf8,#14b8a6); z-index:50}
+      .thumbs::-webkit-scrollbar{display:none}
+      .content p{margin-bottom:0.5rem; color: rgba(166, 211, 230, .95)}
+      .content ul{list-style:disc; padding-left:1.2rem; color: rgba(166,211,230,.95)}
+      .content li{margin-bottom:.25rem}
+      .paper{background:rgba(255,255,255,.03)}
+    </style>
+  </head>
+  <body class="overflow-y-scroll">
+    <div id="root"></div>
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script>
+      const slides = [{"title": "Cr ypto Blue Rocks", "body": "Decentralized AI-Agent Marketplace & Oracle Layer f or Crypto\nTrading Intelligence"}, {"title": "Bridging AI Intelligence with On-Chain V erification", "body": "Crypto Blue Blocks  is a decentralized AI-agent marketplace and oracle\nlayer that revolutionizes how trading algorithms, da ta feeds, and\nmarket signals are created, tested, and monetized.\nWe're building a tri-sided market connecting trader s, algorithm\ncreators, and data providers through transparent, c omposable\ninfrastructure that combines classical computation w ith cutting-edge\nquantum capabilities.\n/g71 W ebsite:  cryptoblueblocks.xyz"}, {"title": "The Fragmentation Problem", "body": "Today's on-chain data and trading infrastructure is fragmented, static,\nand closed-source . AI agents and quantitative traders struggle with\nunreliable, non-composable datasets that limit innovation and create\nsystemic risks.\n75%\nAPI Dependency\nIndependent algo\ntraders relying on\ncentralized APIs like\nBinance, LunarCrush,\nand Santiment80%\nLimited Oracle\nData\nDeFi protocols\ndepend on price-only\noracles, ignoring\nbehavioral and\nsentiment signals$1.5B\nAnnual Losses\nLost due to model\noverfitting from poor\ndata provenance\n(Messari 2024)"}, {"title": "Current Market Landscape", "body": "Existing solutions address only fragments of the pr oblem, leaving critical gaps in the ecosystem.\nChainlink / DIA / Pyth\nType:  Oracle networks\nLimitations:  Price feeds only, limited composability, no AI int egration capabilities\nLunarCrush / Santiment\nType:  Social data platforms\nLimitations:  Closed SaaS models, off-chain only, no incentive s tructures\nUMA Optimistic Oracle\nType:  On-chain query system\nLimitations:  Flexible but lacks marketplace functionality and u ser-owned agents\nOcean Protocol\nType:  Data marketplace\nLimitations:  Not focused on real-time AI signals or multichain oracle deployment"}, {"title": "Our Solution: A Complete Intelligence Layer", "body": "Crypto Blue Blocks merges on-chain verifiability  with off-chain\nintelligence , creating a comprehensive oracle and marketplace\nfor AI-driven trading signals.\n01\nData Sources Layer\nAggregates blogs, social feeds (X/Twitter, Reddit),  GitHub developer activity, and RSS crypto news\n02\nSignal Agents Layer\nAI/ML/Quantum agents trained to produce actionable signals: sentiment analysis, correlations, risk\nindexes\n03\nOracle Layer\nMultichain deployment across Ethereum, Solana, and Arbitrum with Blockscout integration\n04\nMarketplace Layer\nDecentralized catalog where anyone can publish or c onsume intelligent data feeds"}, {"title": "Technical Infrastructure", "body": "Built on battle-tested frameworks and cutting-edge decentralized infrastructure:\nHardhat Framework\nIndustry-standard Solidity development environment for smart contract\ncreation, testing, and deployment with comprehensiv e debugging tools\nhardhat.org\nLighthouse Storage\nDecentralized storage solution for feed history, ag ent metadata, and historical\nsignal data with built-in encryption and permanence\nlighthouse.storage\nBlockscout Explorer\nUser-friendly Arbitrum contract explorer providing transparency for end users to\nview contracts and transactions of interest\narbitrum.blockscout.com"}, {"title": "Transformative Use Cases", "body": "DeFi Protocols\nDynamically adjust risk models using social\nsentiment combined with developer activity\nmetricsCrypto Funds\nSubscribe to specialized energy or\nmacroeconomic AI agents for enhanced\nportfolio management\nIndividual Traders\nRent or purchase algorithmic signal feeds tailored to specific trading strategies and timeframes\nDevelopers & Researchers\nMonetize proprietary AI agents built in Python, Rus t, or Solidity through the marketplace\nQuantum-Ready Simulations\nLeverage hybrid quantum/classical data aggregation for advanced correlation analysis and\npredictions\n/gCE1 Each agent = modular container  (Docker), fully composable on-chain feed\n/g652  Users pay small usage fees , shared between platform and agent creator"}, {"title": "Perfect Market Timing", "body": "AI + Crypto Convergence\n2025 marks the first year where DeFi protocols inte grate LLM/ML-driven risk\nsignals at scale\nMultichain Maturity\nNetworks like Arbitrum and Solana now enable scalab le, cost-effective\noracle deployment\nQuantum Accessibility\nQuantum computation SDKs (IBM Qiskit, D-Wave) becom ing accessible for\nhybrid models\nDataDAO Revolution\nDecentralized data economies growing 400% YoY (Ocea n, Fetch.ai,\nBittensor)\nMarket T AM:\n$4.6B  (2024) ³ projected $12.3B  by 2028\nCompound annual growth rate: 28%"}, {"title": "Revenue Model & Growth Trajectory", "body": "Primary Revenue Streams\n1\nTransaction Fees\n132% per data/agent feed transaction on the\nmarketplace\n2\nSubscription Plans\nPremium access tiers for institutional\nclients and power users\n3\nStaking Rewards\nToken-based staking to access premium\nagents and governance participation\n4\nDAO Governance Fees\nUsers vote, rate, and curate agents to earn\nrewardsProjected Growth\n100+\nActive Agents\nIn Year 1\n$250K\nAnnual Recurring Revenue\nFirst year target\n15K+\nUsers & Data Consumers\nPlatform engagement"}, {"title": "Roadmap & Team", "body": "Development Timeline\n1 Q4 2025 - Hackathon Phase\nOracle prototype on Ethereum +\nSolana, 3 working agents\n(sentiment, dev-activity, energy\ncorrelation), REST API + data feeds\non Lighthouse2 Q1 2026 - MVP Launch\nMarketplace MVP, governance DAO\nalpha, Arbitrum deployment with\nBlockscout integration\n3 Q3 2026 - Community Scale\nOpen agent publishing, quantum-\nsignal beta, 10K+ users, 100+\nagents 4 Q4 2026 - Full Network\nComplete composable oracle\nnetwork, cross-chain billing and\nauto-fee distribution"}, {"title": "Our team ongoing projects", "body": "Defence Chain Europe\nDual use grade project\nSystem for tracking critical supply on\nblockchain + hardware ID\nMyCompany D.O.G.E.\nMultichain dapp for import / export and\nbots agregading info from particular\nsegment of economy\nCrypto Blue Rocks\nMultichain oracle with marketplace for\nbots and trading algorythms using ai or\nquantum tricks"}];
+      const bgFor = (i) => [
+        'assets/background.png', 'assets/market_environment_abstract.png', 'assets/HsJd38ElmjORWMF_j_WCu.png', 'assets/niGI7gLvq1pGDDBDX_Xwo.png', 'assets/XpXFOMAzIvkT9uPgAiOI1.png', 'assets/roadmap1.png', 'assets/roadmap2.png', 'assets/zKNnDdBpvsfDIEy4Ybv0e.png'
+      ][(i)%8];
+
+      const { useEffect, useRef, useState } = React;
+
+      function parseBodyToNodes(text) {
+        if(!text) return [React.createElement('p',{key:0},'')];
+        const lines = text.split('\n');
+        // group into paragraphs; detect bullets
+        let nodes = [];
+        let buf = [];
+        let list = null;
+
+        const flushPara = () => {
+          if(buf.length) {
+            nodes.push(React.createElement('p',{key:'p'+nodes.length, className:'leading-relaxed'}, buf.join(' ')));
+            buf = [];
+          }
+        };
+        const flushList = () => {
+          if(list) { nodes.push(list); list = null; }
+        };
+
+        lines.forEach((ln) => {
+          const s = ln.trim();
+          const isBullet = /^([•\-\u2013\*]|\d+\.)\s+/.test(s);
+          if(isBullet) {
+            flushPara();
+            if(!list) list = React.createElement('ul', {key:'ul'+nodes.length}, []);
+            const item = s.replace(/^([•\-\u2013\*]|\d+\.)\s+/, '');
+            list.props.children.push(React.createElement('li', {key:'li'+list.props.children.length}, item));
+          } else if(s === '') {
+            flushList(); flushPara();
+          } else {
+            buf.push(s);
+          }
+        });
+        flushList(); flushPara();
+        return nodes;
+      }
+
+      function useProgress() {
+        const [value, setValue] = React.useState(0);
+        React.useEffect(()=>{
+          const onScroll = ()=>{
+            const max = document.body.scrollHeight - innerHeight;
+            setValue(Math.max(0, Math.min(1, scrollY/max)));
+          };
+          addEventListener('scroll', onScroll, {passive:true}); onScroll();
+          return ()=> removeEventListener('scroll', onScroll);
+        },[]);
+        return value;
+      }
+
+      function App(){
+        const value = useProgress();
+        const refs = useRef([]);
+        const [active, setActive] = useState(0);
+
+        useEffect(()=>{ refs.current = refs.current.slice(0, slides.length); },[]);
+
+        useEffect(()=>{
+          const io = new IntersectionObserver((entries)=>{
+            entries.forEach(e=>{ if(e.isIntersecting) setActive(parseInt(e.target.dataset.index,10)); });
+          }, {threshold:.55});
+          refs.current.forEach(el=> el && io.observe(el));
+          return ()=> io.disconnect();
+        },[]);
+
+        return (
+          React.createElement(React.Fragment, null,
+            React.createElement('div', {className:'progress', style:{width:(value*100)+'%'}}),
+            React.createElement('main', {className:'snap'},
+              slides.map((s,i)=>(
+                React.createElement('section', {className:'slide relative flex items-center justify-center p-4 md:p-8', key:i, ref:el=>refs.current[i]=el, 'data-index':i},
+                  React.createElement('div', {className:'absolute inset-0 -z-10 bg-cover bg-center opacity-20', style:{backgroundImage:`url(${bgFor(i)})`}}),
+                  i===0
+                    ? React.createElement('div', {className:'max-w-5xl w-full text-center'},
+                        React.createElement('img',{src:'assets/logo.png', className:'w-44 md:w-60 mx-auto drop-shadow-xl mb-4', alt:'Logo'}),
+                        React.createElement('h1',{className:'text-3xl md:text-6xl font-bold tracking-tight mb-2'}, s.title || 'Crypto Blue Rocks'),
+                        React.createElement('div', {className:'content text-cyan-200/90 mx-auto max-w-3xl'}, parseBodyToNodes(s.body))
+                      )
+                    : React.createElement('div', {className:'paper max-w-5xl w-full rounded-2xl border border-cyan-400/20 p-4 md:p-8 backdrop-blur-sm'}, 
+  React.createElement('h2',{className:'text-2xl md:text-4xl font-bold mb-3 md:mb-4'}, s.title || ('Slajd '+(i+1))),
+  React.createElement('div', {className:'content text-cyan-100/90 text-sm md:text-base leading-normal'}, parseBodyToNodes(s.body)),
+  (i===slides.length-1) && React.createElement('div', {className:'mt-6 md:mt-8 flex flex-col md:flex-row items-center justify-between gap-4'},
+     React.createElement('a', {href:'https://x.com/MyCompanyDOGE', target:'_blank', rel:'noopener', className:'flex items-center gap-3 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-cyan-400/20'},
+        React.createElement('img',{src:'assets/logo_doge.png', alt:'My Company D.O.G.E.', className:'w-12 h-12 rounded-full'}),
+        React.createElement('span',{className:'font-semibold'},'Follow on X: @MyCompanyDOGE')
+     ),
+     React.createElement('a', {href:'https://t.me/Barneyblockchain', target:'_blank', rel:'noopener', className:'text-brand1 hover:underline text-base md:text-lg'}, 'Contact t.me/Barneyblockchain')
+  )
+)
+                )
+              ))
+            ),
+            // Right-edge rail with 11 buttons + top
+            React.createElement('aside', {className:'fixed right-2 md:right-3 top-1/2 -translate-y-1/2 z-50'},
+              React.createElement('div', {className:'flex flex-col gap-2 max-h-[88vh] overflow-auto p-2 bg-black/30 rounded-xl border border-cyan-400/20'},
+                [React.createElement('button',{key:'top', title:'Góra', onClick:()=>window.scrollTo({top:0,behavior:'smooth'}),
+                   className:'w-12 h-12 rounded-full bg-gradient-to-b from-brand1 to-brand2 text-slate-900 font-bold'}, '↑')]
+                .concat(slides.map((s,i)=> React.createElement('button',{key:i, onClick:()=>refs.current[i].scrollIntoView({behavior:'smooth'}),
+                    className:'w-12 h-12 rounded-lg border bg-center bg-cover opacity-80 '+(i===active?'outline outline-2 outline-brand2 opacity-100 border-transparent':'border-cyan-400/20'),
+                    title:(i+1)+'. '+(s.title||'Slajd'),
+                    style:{backgroundImage:`url(${bgFor(i)})`} }, i+1 )))
+              )
+            ),
+            // Tentacle back-to-top for mobile reachability
+            React.createElement('button',{className:'fixed right-4 bottom-4 z-50 w-14 h-14 rounded-full bg-black/40 backdrop-blur shadow-lg grid place-items-center md:hidden',
+              onClick:()=>window.scrollTo({top:0,behavior:'smooth'})}, 
+              React.createElement('span',{className:'text-xl font-bold'},'↑')
+            )
+          )
+        );
+      }
+
+      ReactDOM.createRoot(document.getElementById('root')).render(React.createElement(App));
+    </script>
+  </body>
+</html>
